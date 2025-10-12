@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\attribute_error.py", line 10, in <module>
+    main()
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\attribute_error.py", line 7, in main
+    obj.missing_method()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'Example' object has no attribute 'missing_method'

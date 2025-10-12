@@ -1,0 +1,12 @@
+[project]
+name = "tracepy"
+version = "0.1.0"
+description = "A lightweight CLI wrapper that cleans up Python stack traces and adds rich text formatting for better readability."
+authors = [
+     { name = "Michal Balogh", email = "baloghmichal03@gmail.com" }
+]
+requires-python = ">=3.8"
+dependencies = ["rich>=13.0"]
+
+[project.scripts]
+tracepy = "tracepy.cli:main"

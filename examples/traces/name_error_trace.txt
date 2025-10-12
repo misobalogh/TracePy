@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\name_error.py", line 5, in <module>
+    main()
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\name_error.py", line 2, in main
+    print(undefined_variable)
+          ^^^^^^^^^^^^^^^^^^
+NameError: name 'undefined_variable' is not defined

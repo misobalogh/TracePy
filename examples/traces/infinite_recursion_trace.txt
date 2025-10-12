@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\infinite_recursion.py", line 5, in <module>
+    recurse()
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\infinite_recursion.py", line 2, in recurse
+    return recurse()
+           ^^^^^^^^^
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\infinite_recursion.py", line 2, in recurse
+    return recurse()
+           ^^^^^^^^^
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\infinite_recursion.py", line 2, in recurse
+    return recurse()
+           ^^^^^^^^^
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded

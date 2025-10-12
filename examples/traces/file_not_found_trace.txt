@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\file_not_found.py", line 6, in <module>
+    main()
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\file_not_found.py", line 2, in main
+    with open("missing_file.txt", "r") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'missing_file.txt'

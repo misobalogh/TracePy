@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\value_error.py", line 5, in <module>
+    main()
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\value_error.py", line 2, in main
+    int("not_a_number")
+ValueError: invalid literal for int() with base 10: 'not_a_number'

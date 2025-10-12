@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\index_error.py", line 12, in <module>
+    main()
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\index_error.py", line 2, in main
+    fun_call()
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\index_error.py", line 5, in fun_call
+    index_out_of_range()
+  File "C:\Users\balog\Code_win\Code\TracePy\examples\errors\index_error.py", line 9, in index_out_of_range
+    print(lst[5])
+          ~~~^^^
+IndexError: list index out of range
