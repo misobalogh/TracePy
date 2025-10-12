@@ -2,11 +2,29 @@
 name = "tracepy"
 version = "0.1.0"
 description = "A lightweight CLI wrapper that cleans up Python stack traces and adds rich text formatting for better readability."
+readme = "README.md"
 authors = [
      { name = "Michal Balogh", email = "baloghmichal03@gmail.com" }
 ]
-requires-python = ">=3.8"
-dependencies = ["rich>=13.0"]
+requires-python = ">=3.12"
+dependencies = [
+    "rich>=14.2.0",
+    "ruff>=0.14.0",
+]
 
 [project.scripts]
-tracepy = "tracepy.cli:main"
+tracepy = "tracepy:main"
+
+[build-system]
+requires = ["uv_build>=0.9.2,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+    "pytest-cov>=7.0.0",
+]
+
+
+[tool.ruff]
+exclude = ["examples/errors/*.py"]
